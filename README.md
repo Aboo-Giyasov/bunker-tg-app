@@ -1,0 +1,1 @@
+# zamin-sky-miniapp
